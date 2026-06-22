@@ -1,0 +1,6 @@
+class_value,class_label,pixel_count,area_sq_km,percentage_of_valid_area
+0,NoData,5071536,507.1536,0.0
+1,Very low NDVI / non-vegetation,87767850,8776.785,76.0
+2,Possible vegetation stress,14752289,1475.2289,12.77
+3,Moderate vegetation,12034981,1203.4981,10.42
+4,Healthy vegetation,933744,93.3744,0.81

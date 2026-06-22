@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# QGIS temporary files
+*.qgz~
+*.qgs~
+*.aux.xml
+*.ovr
+
+# Large raw satellite data
+data/
+*.jp2
+
+# Optional: ignore very large GeoTIFFs if needed
+# outputs/*.tif
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large geospatial raster outputs
+outputs/*.tif
+outputs/*.tif.aux.xml
+*.aux.xml
+*.ovr
